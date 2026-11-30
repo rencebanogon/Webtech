@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.card h2{
+    color: darkgreen;
+}
